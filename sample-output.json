@@ -1,0 +1,262 @@
+[
+  {
+    "id": "shine.com:20059068",
+    "url": "https://www.shine.com/jobs/senior-python-developer/stalwart-management-consulting/20059068",
+    "title": "Senior Python Developer",
+    "companyName": "Stalwart Management Consulting",
+    "confidentialCompany": false,
+    "companyUrl": null,
+    "locationLabel": "Bangalore",
+    "city": "Bangalore",
+    "region": "Karnataka",
+    "postalCode": null,
+    "country": "IN",
+    "remote": "unknown",
+    "employmentType": "full_time",
+    "salaryMin": 1400000,
+    "salaryMax": 1800000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "datePosted": "2026-11-11T12:11:15+05:30",
+    "validThrough": "2026-11-26T12:11:13+05:30",
+    "experienceLevel": "5 to 9 Yrs",
+    "industry": "BPO / Call Center",
+    "skills": [
+      "python"
+    ],
+    "source": "shine.com",
+    "sourceId": "20059068",
+    "scrapedAt": "2026-11-27T06:49:41.633Z",
+    "locations": [
+      "Bangalore"
+    ],
+    "experienceYearsMin": 5,
+    "experienceYearsMax": 9,
+    "salaryLabel": "14 - 18 Lakh/Yr",
+    "functionalAreas": [
+      "Content Development"
+    ],
+    "badges": [
+      "activelyHiring"
+    ],
+    "isWalkIn": false,
+    "applyUrl": "https://www.shine.com/jobs/senior-python-developer/stalwart-management-consulting/20059068",
+    "companyId": 689701,
+    "searchUrl": "https://www.shine.com/job-search/python-developer-jobs",
+    "description": "About the Role\n\nAs a Senior Python Developer, you will be engaged in the design, development, and maintenance of robust software applications tailored to meet client requirements. Your role involves writing high-quality code and ensuring the performance and reliability of applications.\n\nWhat You'll…"
+  },
+  {
+    "id": "shine.com:20153415",
+    "url": "https://www.shine.com/jobs/python-developer-mid-level/white-blink/20153415",
+    "title": "Python Developer - Mid Level",
+    "companyName": "White Blink",
+    "confidentialCompany": false,
+    "companyUrl": null,
+    "locationLabel": "Bangalore",
+    "city": "Bangalore",
+    "region": "Karnataka",
+    "postalCode": null,
+    "country": "IN",
+    "remote": "hybrid",
+    "employmentType": "full_time",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryPeriod": null,
+    "datePosted": "2026-11-26T05:39:21+05:30",
+    "validThrough": "2027-01-25T05:39:20+05:30",
+    "experienceLevel": "2 to 6 Yrs",
+    "industry": "IT Services & Consulting",
+    "skills": [
+      "Python",
+      "Flask",
+      "Django",
+      "AWS",
+      "GCP",
+      "Azure",
+      "FastAPI",
+      "React",
+      "S3",
+      "RDS"
+    ],
+    "source": "shine.com",
+    "sourceId": "20153415",
+    "scrapedAt": "2026-11-27T06:49:41.633Z",
+    "locations": [
+      "Bangalore"
+    ],
+    "experienceYearsMin": 2,
+    "experienceYearsMax": 6,
+    "salaryLabel": null,
+    "functionalAreas": [
+      "General / Other Software"
+    ],
+    "badges": [
+      "earlyApplicant"
+    ],
+    "isWalkIn": false,
+    "applyUrl": "https://www.shine.com/jobs/python-developer-mid-level/white-blink/20153415",
+    "companyId": 769865,
+    "searchUrl": "https://www.shine.com/job-search/python-developer-jobs",
+    "description": "Note: Please answer all screening questions for a successful application. If you fail to answer any of the screening questions, our ATS Software will automatically reject your application.\n\nAbout Us:\n\nWe're White Blink, a small, fast moving product & consulting team building SaaS and AI solutions…"
+  },
+  {
+    "id": "shine.com:20159370",
+    "url": "https://www.shine.com/jobs/python-backend-developer-django-postgresql/hr-search-india-private-limited/20159370",
+    "title": "Python Backend Developer - Django, Postgresql",
+    "companyName": "HR SEARCH INDIA PRIVATE LIMITED",
+    "confidentialCompany": false,
+    "companyUrl": null,
+    "locationLabel": "Hyderabad",
+    "city": "Hyderabad",
+    "region": "Telangana",
+    "postalCode": null,
+    "country": "IN",
+    "remote": "unknown",
+    "employmentType": "full_time",
+    "salaryMin": 800000,
+    "salaryMax": 1400000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "datePosted": "2026-11-26T18:26:04+05:30",
+    "validThrough": "2026-12-11T18:26:01+05:30",
+    "experienceLevel": "3 to 8 Yrs",
+    "industry": "E-Learning",
+    "skills": [
+      "python",
+      "django",
+      "postgresql"
+    ],
+    "source": "shine.com",
+    "sourceId": "20159370",
+    "scrapedAt": "2026-11-27T06:49:41.633Z",
+    "locations": [
+      "Hyderabad"
+    ],
+    "experienceYearsMin": 3,
+    "experienceYearsMax": 8,
+    "salaryLabel": "8 - 14 Lakh/Yr",
+    "functionalAreas": [
+      "Sales / BD"
+    ],
+    "badges": [
+      "activelyHiring",
+      "earlyApplicant"
+    ],
+    "isWalkIn": false,
+    "applyUrl": "https://www.shine.com/jobs/python-backend-developer-django-postgresql/hr-search-india-private-limited/20159370",
+    "companyId": 770676,
+    "searchUrl": "https://www.shine.com/job-search/python-developer-jobs",
+    "description": "About the Role\nBy successfully developing and maintaining robust backend systems, you will play a critical role in supporting our applications and services.\n\nWhat You'll Do\n- Build and sustain server-side applications utilizing Python and Django.\n- Work alongside front-end developers to seamlessly…"
+  },
+  {
+    "id": "shine.com:20138246",
+    "url": "https://www.shine.com/jobs/python-developer-gcp-google-cloud-react/alphacom-systems-and-solutions-pvt-ltd/20138246",
+    "title": "Python Developer - GCP, Google Cloud, React",
+    "companyName": "Alphacom Systems and Solutions Pvt Ltd",
+    "confidentialCompany": false,
+    "companyUrl": null,
+    "locationLabel": "Kalyan, Panvel, Kolkata, Chennai, Navi Mumbai, Bangalore, Bhiwandi, Mumbai City, Hyderabad, Pune",
+    "city": null,
+    "region": null,
+    "postalCode": null,
+    "country": "IN",
+    "remote": "unknown",
+    "employmentType": "full_time",
+    "salaryMin": 100000,
+    "salaryMax": 1000000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "datePosted": "2026-11-25T16:07:30+05:30",
+    "validThrough": "2026-12-10T16:07:28+05:30",
+    "experienceLevel": "3 to 6 Yrs",
+    "industry": "IT Services & Consulting",
+    "skills": [
+      "python",
+      "gcp",
+      "google cloud",
+      "react",
+      "reactjs",
+      "react js"
+    ],
+    "source": "shine.com",
+    "sourceId": "20138246",
+    "scrapedAt": "2026-11-27T06:49:41.633Z",
+    "locations": [
+      "Kalyan",
+      "Panvel",
+      "Kolkata",
+      "Chennai",
+      "Navi Mumbai",
+      "Bangalore",
+      "Bhiwandi",
+      "Mumbai City",
+      "Hyderabad",
+      "Pune"
+    ],
+    "experienceYearsMin": 3,
+    "experienceYearsMax": 6,
+    "salaryLabel": "1.0 - 10 Lakh/Yr",
+    "functionalAreas": [
+      "Client Server"
+    ],
+    "badges": [
+      "activelyHiring",
+      "earlyApplicant"
+    ],
+    "isWalkIn": false,
+    "applyUrl": "https://www.shine.com/jobs/python-developer-gcp-google-cloud-react/alphacom-systems-and-solutions-pvt-ltd/20138246",
+    "companyId": 595334,
+    "searchUrl": "https://www.shine.com/job-search/python-developer-jobs",
+    "description": "The Opportunity\n\nThis role is a great fit for a Python Developer with solid experience in Python programming and expertise in Google Cloud Platform (GCP). Familiarity with React or its variants (ReactJS, React JS) will be essential for success in this position.\n\nYour Day-to-Day\n\n- Develop and…"
+  },
+  {
+    "id": "shine.com:20137665",
+    "url": "https://www.shine.com/jobs/junior-software-developer-java-python/meeden-labs-private-limited/20137665",
+    "title": "Junior Software Developer - Java, Python",
+    "companyName": "MEEDEN LABS PRIVATE LIMITED",
+    "confidentialCompany": false,
+    "companyUrl": null,
+    "locationLabel": "Bangalore",
+    "city": "Bangalore",
+    "region": "Karnataka",
+    "postalCode": null,
+    "country": "IN",
+    "remote": "unknown",
+    "employmentType": "full_time",
+    "salaryMin": 300000,
+    "salaryMax": 500000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "datePosted": "2026-11-25T15:47:08+05:30",
+    "validThrough": "2026-12-10T15:47:06+05:30",
+    "experienceLevel": "0 to 2 Yrs",
+    "industry": "IT Services & Consulting",
+    "skills": [
+      "java",
+      "python"
+    ],
+    "source": "shine.com",
+    "sourceId": "20137665",
+    "scrapedAt": "2026-11-27T06:49:41.633Z",
+    "locations": [
+      "Bangalore"
+    ],
+    "experienceYearsMin": 0,
+    "experienceYearsMax": 2,
+    "salaryLabel": "3.0 - 5 Lakh/Yr",
+    "functionalAreas": [
+      "Recruitment",
+      "HR"
+    ],
+    "badges": [
+      "activelyHiring",
+      "earlyApplicant"
+    ],
+    "isWalkIn": false,
+    "applyUrl": "https://www.shine.com/jobs/junior-software-developer-java-python/meeden-labs-private-limited/20137665",
+    "companyId": 751457,
+    "searchUrl": "https://www.shine.com/job-search/python-developer-jobs",
+    "description": "This role is designed for individuals eager to start their careers in software development, particularly those with a foundation in Java and Python. As a Junior Software Developer, you will engage in the development and maintenance of software applications while enhancing your technical skills…"
+  }
+]
